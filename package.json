@@ -1,0 +1,57 @@
+{
+  "name": "robinhood-nodets",
+  "version": "1.0.5",
+  "description": "Comprehensive TypeScript API wrapper for the Robinhood private API",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "prepare": "npm run build",
+    "test": "npm run typecheck && npm run build && node --experimental-test-module-mocks --test test/*.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "release": "standard-version"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vovanmix-oss/robinhood-nodets.git"
+  },
+  "keywords": [
+    "robinhood",
+    "trading",
+    "api",
+    "stock",
+    "finance"
+  ],
+  "author": "vovanmix",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/vovanmix-oss/robinhood-nodets/issues"
+  },
+  "homepage": "https://github.com/vovanmix-oss/robinhood-nodets",
+  "devDependencies": {
+    "@types/uuid": "^10.0.0",
+    "ava": "^0.17.0",
+    "coveralls": "^2.11.15",
+    "nyc": "^10.0.0",
+    "standard-version": "^7.0.0",
+    "typescript": "^5.7.3",
+    "@types/node": "^22.0.0"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.1",
+    "uuid": "^11.0.5"
+  }
+}

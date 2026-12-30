@@ -1,0 +1,16 @@
+node_modules
+test
+.github
+.vscode
+.env
+.editorconfig
+.gitignore
+**/.env
+examples
+coverage/
+.nyc_output/
+*.log
+tsconfig.json
+.DS_Store
+CHANGELOG.md
+AUTHORS
